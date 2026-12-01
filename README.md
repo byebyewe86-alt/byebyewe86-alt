@@ -1,3 +1,4 @@
+
 <h2 align="left">
   Hi 👋! I'm Saanvi Patnaik, a CSE (AI & ML) student from India 🇮🇳<br><br>
   I'm interested in AI/ML, software development, and building practical projects. Currently exploring machine learning, deep learning, and open-source.
@@ -68,6 +69,6 @@ Real-time hand gesture recognition for RC car control using MediaPipe and Comput
 
 ###
 
-<img align="center" src="https://raw.githubusercontent.com/byebyewe86-alt/byebyewe86-alt/snake-output/snake.svg" alt="Snake animation" />
+<img align="center" src="https://raw.githubusercontent.com/byebyewe86-alt/byebyewe86-alt/gh-pages/snake.svg" alt="Snake animation" />
 
 ###
