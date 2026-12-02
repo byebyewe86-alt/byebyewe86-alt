@@ -1,7 +1,13 @@
 <h2 align="left">
-  Hi!! I'm Saanvi Patnaik, a CSE (AI & ML) student from India 🇮🇳<br><br>
+  Hi 👋! I'm Saanvi Patnaik, a CSE (AI & ML) student from India 🇮🇳<br><br>
   I'm interested in AI/ML, software development, and building practical projects. Currently exploring machine learning, deep learning, and open-source.
 </h2>
+
+
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/byebyewe86-alt/byebyewe86-alt/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="Most used languages" />
+</div>
 
 
 
@@ -23,27 +29,27 @@
 
 
 
-<h2 align="left"> Featured Projects</h2>
+<h2 align="left">🚀 Featured Projects</h2>
 
- CovidSense
+🦠 CovidSense
 
 AI Epidemic Spread Predictor — a machine learning project focused on predicting and analyzing epidemic spread patterns.
 
- MindCheck
+🧠 MindCheck
 
 AI Mental Health Companion — an AI-based project designed to provide supportive mental health interactions.
 
- Natural Gas Pricing Model
+📈 Natural Gas Pricing Model
 
 Financial modeling and machine learning project focused on commodity pricing, credit risk analysis, and FICO score bucketing using Python.
 
- DriveByGesture
+🚗 DriveByGesture
 
 Real-time hand gesture recognition for RC car control using MediaPipe and Computer Vision.
 
 
 
-<h2 align="left"> Achievements & Open Source</h2>
+<h2 align="left">🏆 Achievements & Open Source</h2>
 
 GITAM Student Ambassador
 
@@ -54,6 +60,7 @@ Toastmasters — Competent Gavelier Communicator
 <h2 align="left">🤝 Connect With Me</h2>
 
 <div align="left">
+
   <a href="https://www.linkedin.com/in/saanvi-patnaik-5a9000284/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn" />
   </a>
@@ -61,6 +68,7 @@ Toastmasters — Competent Gavelier Communicator
   <a href="mailto:byebyewe86@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Gmail" />
   </a>
+
 </div>
 
 
