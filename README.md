@@ -1,6 +1,6 @@
 
 <h2 align="left">
-  Hi 👋! I'm Saanvi Patnaik, a CSE (AI & ML) student from India 🇮🇳<br><br>
+  Hi!! I'm Saanvi Patnaik, a CSE (AI & ML) student from India 🇮🇳<br><br>
   I'm interested in AI/ML, software development, and building practical projects. Currently exploring machine learning, deep learning, and open-source.
 </h2>
 
@@ -32,23 +32,23 @@
 
 ###
 
-<h2 align="left">🚀 Featured Projects</h2>
+<h2 align="left"> Featured Projects</h2>
 
-### 🦠 CovidSense
+###  CovidSense
 AI Epidemic Spread Predictor — a machine learning project focused on predicting and analyzing epidemic spread patterns.
 
-### 🧠 MindCheck
+###  MindCheck
 AI Mental Health Companion — an AI-based project designed to provide supportive mental health interactions.
 
-### 📈 Natural Gas Pricing Model
+###  Natural Gas Pricing Model
 Financial modeling and machine learning project focused on commodity pricing, credit risk analysis, and FICO score bucketing using Python.
 
-### 🚗 DriveByGesture
+###  DriveByGesture
 Real-time hand gesture recognition for RC car control using MediaPipe and Computer Vision.
 
 ###
 
-<h2 align="left">🏆 Achievements & Open Source</h2>
+<h2 align="left"> Achievements & Open Source</h2>
 
 - GITAM Student Ambassador
 - Toastmasters — Competent Gavelier Communicator
