@@ -1,3 +1,4 @@
+
 name: Generate stats card
 
 on:
@@ -23,9 +24,10 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=byebyewe86-alt&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false
+          options: username=byebyewe86-alt&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=false&disable_animations=false&theme=dracula&locale=en&hide_border=false
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Push stats.svg to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
